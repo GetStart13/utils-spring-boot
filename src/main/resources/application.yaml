@@ -1,0 +1,22 @@
+spring:
+    application:
+        name: utils-spring-boot
+
+third-party-api-clients:
+    configs:
+        third-party-platform:
+            base-url: https://api.github.com
+            connect-timeout: 5000     # 毫秒
+            read-timeout: 10000        # 毫秒
+            timeout: 15000             # 整体超时
+            retry-times: 3             # 重试次数
+            headers:
+                Authorization: edafeaefefd
+        other-service-platform:
+            base-url: https://jsonplaceholder.typicode.com
+            connect-timeout: 5000     # 毫秒
+            read-timeout: 10000        # 毫秒
+            timeout: 15000             # 整体超时
+            retry-times: 3             # 重试次数
+#            headers:
+#                x-api-key: "my-secret-key"
